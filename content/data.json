@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-21T14:17:21Z",
+  "generated_at": "2026-11-27T20:52:57Z",
   "counts": {
-    "backblasts": 296,
+    "backblasts": 299,
     "pax": 64,
     "aos": 3,
     "since_year": "2023",
-    "latest_post": "2026-11-21"
+    "latest_post": "2026-11-26"
   },
   "aos": [
     {
@@ -25,21 +25,21 @@
     {
       "slug": "big-toe",
       "f3_name": "Big Toe",
-      "posts": 266,
-      "qs": 75,
+      "posts": 269,
+      "qs": 76,
       "aos": [
         "ad-astra",
         "beehive",
         "caffeine"
       ],
       "earliest": "2023-08-10",
-      "latest": "2026-11-21",
-      "latest_q": "2026-11-21"
+      "latest": "2026-11-26",
+      "latest_q": "2026-11-26"
     },
     {
       "slug": "farmers-only",
       "f3_name": "Farmers Only",
-      "posts": 264,
+      "posts": 266,
       "qs": 41,
       "aos": [
         "ad-astra",
@@ -47,13 +47,13 @@
         "caffeine"
       ],
       "earliest": "2023-08-17",
-      "latest": "2026-11-21",
+      "latest": "2026-11-24",
       "latest_q": "2026-11-05"
     },
     {
       "slug": "404",
       "f3_name": "404",
-      "posts": 221,
+      "posts": 223,
       "qs": 39,
       "aos": [
         "ad-astra",
@@ -61,48 +61,48 @@
         "caffeine"
       ],
       "earliest": "2024-02-29",
-      "latest": "2026-11-21",
+      "latest": "2026-11-26",
       "latest_q": "2026-11-12"
     },
     {
       "slug": "waco",
       "f3_name": "Waco",
-      "posts": 182,
+      "posts": 185,
       "qs": 46,
       "aos": [
         "ad-astra",
         "beehive"
       ],
       "earliest": "2024-05-02",
-      "latest": "2026-11-17",
+      "latest": "2026-11-26",
       "latest_q": "2026-11-17"
     },
     {
       "slug": "wreck-it",
       "f3_name": "Wreck It",
-      "posts": 117,
-      "qs": 3,
+      "posts": 120,
+      "qs": 4,
       "aos": [
         "ad-astra",
         "beehive"
       ],
       "earliest": "2025-06-05",
-      "latest": "2026-11-17",
-      "latest_q": "2026-09-10"
+      "latest": "2026-11-26",
+      "latest_q": "2026-11-24"
     },
     {
       "slug": "dizzy",
       "f3_name": "Dizzy",
-      "posts": 98,
-      "qs": 18,
+      "posts": 100,
+      "qs": 19,
       "aos": [
         "ad-astra",
         "beehive",
         "caffeine"
       ],
       "earliest": "2025-04-03",
-      "latest": "2026-11-21",
-      "latest_q": "2026-11-07"
+      "latest": "2026-11-24",
+      "latest_q": "2026-11-19"
     },
     {
       "slug": "sawdust",
@@ -133,7 +133,7 @@
     {
       "slug": "casio",
       "f3_name": "Casio",
-      "posts": 64,
+      "posts": 66,
       "qs": 5,
       "aos": [
         "ad-astra",
@@ -141,7 +141,7 @@
         "caffeine"
       ],
       "earliest": "2026-02-24",
-      "latest": "2026-11-21",
+      "latest": "2026-11-26",
       "latest_q": "2026-11-10"
     },
     {
@@ -196,6 +196,19 @@
       "latest_q": null
     },
     {
+      "slug": "dial-up",
+      "f3_name": "Dial Up",
+      "posts": 20,
+      "qs": 1,
+      "aos": [
+        "ad-astra",
+        "beehive"
+      ],
+      "earliest": "2024-06-27",
+      "latest": "2026-11-26",
+      "latest_q": "2025-10-21"
+    },
+    {
       "slug": "ariel",
       "f3_name": "Ariel",
       "posts": 19,
@@ -208,17 +221,18 @@
       "latest_q": "2024-02-01"
     },
     {
-      "slug": "dial-up",
-      "f3_name": "Dial Up",
-      "posts": 18,
-      "qs": 1,
+      "slug": "van-gogh",
+      "f3_name": "Van Gogh",
+      "posts": 19,
+      "qs": 0,
       "aos": [
         "ad-astra",
-        "beehive"
+        "beehive",
+        "caffeine"
       ],
-      "earliest": "2024-06-27",
-      "latest": "2026-02-12",
-      "latest_q": "2025-10-21"
+      "earliest": "2026-09-17",
+      "latest": "2026-11-24",
+      "latest_q": null
     },
     {
       "slug": "blackout",
@@ -231,20 +245,6 @@
       "earliest": "2023-08-17",
       "latest": "2024-07-11",
       "latest_q": "2023-10-12"
-    },
-    {
-      "slug": "van-gogh",
-      "f3_name": "Van Gogh",
-      "posts": 17,
-      "qs": 0,
-      "aos": [
-        "ad-astra",
-        "beehive",
-        "caffeine"
-      ],
-      "earliest": "2026-09-17",
-      "latest": "2026-11-21",
-      "latest_q": null
     },
     {
       "slug": "plot-twist",
@@ -470,18 +470,6 @@
       "latest_q": null
     },
     {
-      "slug": "captain-kirk",
-      "f3_name": "Captain Kirk",
-      "posts": 4,
-      "qs": 0,
-      "aos": [
-        "ad-astra"
-      ],
-      "earliest": "2023-08-10",
-      "latest": "2023-09-07",
-      "latest_q": null
-    },
-    {
       "slug": "blanks",
       "f3_name": "Blanks",
       "posts": 4,
@@ -491,6 +479,18 @@
       ],
       "earliest": "2023-08-10",
       "latest": "2023-09-14",
+      "latest_q": null
+    },
+    {
+      "slug": "captain-kirk",
+      "f3_name": "Captain Kirk",
+      "posts": 4,
+      "qs": 0,
+      "aos": [
+        "ad-astra"
+      ],
+      "earliest": "2023-08-10",
+      "latest": "2023-09-07",
       "latest_q": null
     },
     {
@@ -716,8 +716,8 @@
       "latest_q": null
     },
     {
-      "slug": "lost-found",
-      "f3_name": "Lost & Found",
+      "slug": "loofah",
+      "f3_name": "Loofah",
       "posts": 1,
       "qs": 0,
       "aos": [
@@ -728,8 +728,8 @@
       "latest_q": null
     },
     {
-      "slug": "loofah",
-      "f3_name": "Loofah",
+      "slug": "lost-found",
+      "f3_name": "Lost & Found",
       "posts": 1,
       "qs": 0,
       "aos": [
@@ -800,8 +800,8 @@
       "latest_q": null
     },
     {
-      "slug": "baldtire",
-      "f3_name": "Baldtire",
+      "slug": "clipless",
+      "f3_name": "Clipless",
       "posts": 1,
       "qs": 0,
       "aos": [
@@ -812,8 +812,8 @@
       "latest_q": null
     },
     {
-      "slug": "clipless",
-      "f3_name": "Clipless",
+      "slug": "baldtire",
+      "f3_name": "Baldtire",
       "posts": 1,
       "qs": 0,
       "aos": [
@@ -858,9 +858,51 @@
       "earliest": "2026-04-30",
       "latest": "2026-04-30",
       "latest_q": null
+    },
+    {
+      "slug": "cross-over",
+      "f3_name": "Cross-Over",
+      "posts": 1,
+      "qs": 0,
+      "aos": [
+        "beehive"
+      ],
+      "earliest": "2026-11-24",
+      "latest": "2026-11-24",
+      "latest_q": null
+    },
+    {
+      "slug": "hayhay",
+      "f3_name": "HayHay",
+      "posts": 1,
+      "qs": 0,
+      "aos": [
+        "ad-astra"
+      ],
+      "earliest": "2026-11-26",
+      "latest": "2026-11-26",
+      "latest_q": null
     }
   ],
   "latest_backblasts": [
+    {
+      "slug": "2026-11-26-turkey-day-giving-thanks",
+      "title": "Turkey Day - Giving Thanks.",
+      "date": "2026-11-26",
+      "ao": "ad-astra",
+      "q": "Big Toe",
+      "total_pax": 7,
+      "fngs": 1
+    },
+    {
+      "slug": "2026-11-24-porter-s-pain-bank-making-deposits-paying-interest",
+      "title": "Porter\u2019s Pain Bank - Making Deposits, Paying Interest",
+      "date": "2026-11-24",
+      "ao": "beehive",
+      "q": "Wreck It",
+      "total_pax": 10,
+      "fngs": 1
+    },
     {
       "slug": "2026-11-21-slow-it-down",
       "title": "Slow it down",
@@ -868,6 +910,15 @@
       "ao": "caffeine",
       "q": "Big Toe",
       "total_pax": 7,
+      "fngs": 0
+    },
+    {
+      "slug": "2026-11-19-gravity",
+      "title": "Gravity",
+      "date": "2026-11-19",
+      "ao": "ad-astra",
+      "q": "Dizzy",
+      "total_pax": 6,
       "fngs": 0
     },
     {
@@ -923,33 +974,6 @@
       "q": "Farmers Only",
       "total_pax": 7,
       "fngs": 0
-    },
-    {
-      "slug": "2026-11-03-democracy",
-      "title": "Democracy",
-      "date": "2026-11-03",
-      "ao": "beehive",
-      "q": "Big Toe",
-      "total_pax": 8,
-      "fngs": 1
-    },
-    {
-      "slug": "2026-10-29-cardi-ohhhhhhhhhhhhhhhhhhhhhh",
-      "title": "Cardi-Ohhhhhhhhhhhhhhhhhhhhhh",
-      "date": "2026-10-29",
-      "ao": "ad-astra",
-      "q": "Waco",
-      "total_pax": 8,
-      "fngs": 0
-    },
-    {
-      "slug": "2026-10-27-the-return-of-the-ruck",
-      "title": "The Return of the Ruck",
-      "date": "2026-10-27",
-      "ao": "beehive",
-      "q": "Big Toe",
-      "total_pax": 10,
-      "fngs": 1
     }
   ]
 }
