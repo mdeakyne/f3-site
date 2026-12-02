@@ -11,10 +11,10 @@ pax:
 - Waco
 - Wreck It
 - Casio
-- HayHay
+- HayHay (Downrange)
 - Big Toe
 total_pax: 7
-fngs: 1
+fngs: 0
 vault_path: 07 - F3/Backblasts/2026/2026-11-26-turkey-day-giving-thanks.md
 ---
 

@@ -17,7 +17,7 @@ pax:
 - 'Cross-Over'
 - Wreck It
 total_pax: 10
-fngs: 1
+fngs: 0
 vault_path: 07 - F3/Backblasts/2026/2026-11-24-porter-s-pain-bank-making-deposits-paying-interest.md
 ---
 

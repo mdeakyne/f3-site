@@ -11,7 +11,7 @@ pax:
 - Waco
 - Dizzy
 - Wreck-It
-- FNG
+- Cross-Over
 total_pax: 6
 fngs: 1
 vault_path: 07 - F3/Backblasts/2026/2026-07-02-all-work-no-play-makes-jack-a-dull-boy.md
@@ -21,7 +21,7 @@ Backblast: all work no play makes Jack a dull boy
 Where: #ao-ad-astra
 When: 07/02/26 0530
 Q: 404
-PAX: Farmers Only, Waco, Dizzy, Wreck-It, FNG
+PAX: Farmers Only, Waco, Dizzy, Wreck-It, Cross-Over
 
 Warm up on your own
 

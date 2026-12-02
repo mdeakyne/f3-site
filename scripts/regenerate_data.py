@@ -86,6 +86,9 @@ def load_aos() -> list[dict[str, str]]:
     return sorted(aos, key=lambda ao: ao['name'].lower())
 
 def strip_annotations(name: str) -> str:
+    # A named FNG is an individual, even before receiving an F3 name.
+    if re.fullmatch(r'FNG\s*\([^)]*\)', name.strip(), re.IGNORECASE):
+        return name.strip()
     return re.sub(r'\s*\(.*?\)\s*$', '', name).strip()
 
 def slugify(name: str) -> str:

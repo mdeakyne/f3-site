@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-27T20:52:57Z",
+  "generated_at": "2026-12-02T12:48:26Z",
   "counts": {
     "backblasts": 299,
-    "pax": 64,
+    "pax": 66,
     "aos": 3,
     "since_year": "2023",
     "latest_post": "2026-11-26"
@@ -557,19 +557,6 @@
       "latest_q": null
     },
     {
-      "slug": "fng",
-      "f3_name": "FNG (Grant)",
-      "posts": 3,
-      "qs": 0,
-      "aos": [
-        "ad-astra",
-        "beehive"
-      ],
-      "earliest": "2025-07-08",
-      "latest": "2026-11-03",
-      "latest_q": null
-    },
-    {
       "slug": "hiccup",
       "f3_name": "Hiccup",
       "posts": 3,
@@ -668,6 +655,19 @@
       "latest_q": null
     },
     {
+      "slug": "cross-over",
+      "f3_name": "Cross-Over",
+      "posts": 2,
+      "qs": 0,
+      "aos": [
+        "ad-astra",
+        "beehive"
+      ],
+      "earliest": "2026-07-02",
+      "latest": "2026-11-24",
+      "latest_q": null
+    },
+    {
       "slug": "littleceasar",
       "f3_name": "LittleCeasar",
       "posts": 2,
@@ -704,18 +704,6 @@
       "latest_q": "2026-03-26"
     },
     {
-      "slug": "long-game",
-      "f3_name": "Long Game",
-      "posts": 1,
-      "qs": 0,
-      "aos": [
-        "ad-astra"
-      ],
-      "earliest": "2023-08-10",
-      "latest": "2023-08-10",
-      "latest_q": null
-    },
-    {
       "slug": "loofah",
       "f3_name": "Loofah",
       "posts": 1,
@@ -740,6 +728,18 @@
       "latest_q": null
     },
     {
+      "slug": "long-game",
+      "f3_name": "Long Game",
+      "posts": 1,
+      "qs": 0,
+      "aos": [
+        "ad-astra"
+      ],
+      "earliest": "2023-08-10",
+      "latest": "2023-08-10",
+      "latest_q": null
+    },
+    {
       "slug": "moist",
       "f3_name": "Moist",
       "posts": 1,
@@ -752,8 +752,8 @@
       "latest_q": null
     },
     {
-      "slug": "glee-club",
-      "f3_name": "Glee Club",
+      "slug": "queen-bee",
+      "f3_name": "Queen Bee",
       "posts": 1,
       "qs": 0,
       "aos": [
@@ -764,8 +764,8 @@
       "latest_q": null
     },
     {
-      "slug": "queen-bee",
-      "f3_name": "Queen Bee",
+      "slug": "glee-club",
+      "f3_name": "Glee Club",
       "posts": 1,
       "qs": 0,
       "aos": [
@@ -848,6 +848,18 @@
       "latest_q": null
     },
     {
+      "slug": "fng",
+      "f3_name": "FNG",
+      "posts": 1,
+      "qs": 0,
+      "aos": [
+        "beehive"
+      ],
+      "earliest": "2025-07-08",
+      "latest": "2025-07-08",
+      "latest_q": null
+    },
+    {
       "slug": "honeystinger",
       "f3_name": "HoneyStinger (Downrange)",
       "posts": 1,
@@ -860,20 +872,20 @@
       "latest_q": null
     },
     {
-      "slug": "cross-over",
-      "f3_name": "Cross-Over",
+      "slug": "fng-grant",
+      "f3_name": "FNG (Grant)",
       "posts": 1,
       "qs": 0,
       "aos": [
         "beehive"
       ],
-      "earliest": "2026-11-24",
-      "latest": "2026-11-24",
+      "earliest": "2026-11-03",
+      "latest": "2026-11-03",
       "latest_q": null
     },
     {
       "slug": "hayhay",
-      "f3_name": "HayHay",
+      "f3_name": "HayHay (Downrange)",
       "posts": 1,
       "qs": 0,
       "aos": [
@@ -892,7 +904,7 @@
       "ao": "ad-astra",
       "q": "Big Toe",
       "total_pax": 7,
-      "fngs": 1
+      "fngs": 0
     },
     {
       "slug": "2026-11-24-porter-s-pain-bank-making-deposits-paying-interest",
@@ -901,7 +913,7 @@
       "ao": "beehive",
       "q": "Wreck It",
       "total_pax": 10,
-      "fngs": 1
+      "fngs": 0
     },
     {
       "slug": "2026-11-21-slow-it-down",
