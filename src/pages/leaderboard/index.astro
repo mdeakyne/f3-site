@@ -28,8 +28,17 @@ function tally(filterFrom: string | null): ScopeRow[] {
   const nameBySlug = new Map<string, string>();
   for (const p of site.leaderboard) nameBySlug.set(p.slug, p.f3_name);
 
-  const slugify = (name: string) =>
-    name.toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const slugify = (name: string) => {
+    const trimmed = name.trim();
+    const canonicalName = /^FNG\s*\([^)]*\)$/i.test(trimmed)
+      ? trimmed
+      : trimmed.replace(/\s*\(.*?\)\s*$/, '');
+    return canonicalName
+      .toLowerCase()
+      .trim()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
+  };
 
   for (const bb of allBB) {
     if (filterFrom && bb.date < filterFrom) continue;

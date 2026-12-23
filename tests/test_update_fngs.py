@@ -40,6 +40,19 @@ class FngOverrideTests(unittest.TestCase):
 
         self.assertEqual(posts, [("2026-07-02", 1), ("2026-11-24", 0)])
 
+    def test_named_fng_jacob_keeps_his_caffeine_fng_count(self):
+        updater = load_updater()
+        with tempfile.TemporaryDirectory() as directory:
+            archive = Path(directory) / "backblasts"
+            shutil.copytree(ROOT / "content" / "backblasts", archive)
+            updater.BACKBLASTS_DIR = archive
+            updater.main()
+
+            source = archive / "2026-12-12-12s-big-loop.md"
+            record = updater.parse_frontmatter(source.read_text(encoding="utf-8"))
+
+        self.assertEqual(record["fngs"], 1)
+
     def test_hayhay_is_recorded_as_a_downrange_guest(self):
         updater = load_updater()
         records = [

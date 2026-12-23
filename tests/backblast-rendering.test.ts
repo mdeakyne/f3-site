@@ -16,6 +16,10 @@ function builtBackblast(slug: string): string {
   return readFileSync(join(root, 'dist', 'backblasts', slug, 'index.html'), 'utf8');
 }
 
+function builtPage(slug: string): string {
+  return readFileSync(join(root, 'dist', slug, 'index.html'), 'utf8');
+}
+
 test('renders imported workout sections and exercises as semantic content', () => {
   const html = builtBackblast('2026-10-15-what-goes-up-must-come-down');
 
@@ -31,4 +35,13 @@ test('preserves nested lists and fenced diagrams in structured posts', () => {
 
   assert.match(html, /<li>The setup:\s*<ul>/);
   assert.match(html, /<pre[^>]*data-language="text"[^>]*><code>/);
+});
+
+test('uses canonical profile links for annotated downrange attendees', () => {
+  const html = builtPage('leaderboard');
+
+  assert.match(html, /href="\/pax\/lame\/"[^>]*>Lame \(Downrange\)<\/a>/);
+  assert.doesNotMatch(html, /href="\/pax\/lame-downrange\/"/);
+  assert.equal(html.match(/href="\/pax\/fng-grant\/"[^>]*>FNG \(Grant\)<\/a>/g)?.length, 2);
+  assert.equal(html.match(/href="\/pax\/fng-jacob\/"[^>]*>FNG \(Jacob\)<\/a>/g)?.length, 3);
 });
