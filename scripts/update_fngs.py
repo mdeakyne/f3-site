@@ -89,6 +89,8 @@ MANUAL_OVERRIDES = {
     '2026-07-02-all-work-no-play-makes-jack-a-dull-boy.md': 1,
     # Grant posted as an FNG; he has not been given an F3 name yet.
     '2026-11-03-democracy.md': 1,
+    # Jacob posted as an FNG at Caffeine; he has not been given an F3 name yet.
+    '2026-12-12-12s-big-loop.md': 1,
 }
 
 
